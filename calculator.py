@@ -64,4 +64,4 @@ def main_page():
 
             ui.button('Clear', on_click=clear).classes('w-full mt-2')
 
-ui.run()
+ui.run(on_air='<m59uXlbyxE1K28Y6>')
